@@ -1,0 +1,14 @@
+{
+  "name": "engagelab-otp",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for EngageLab OTP — send, verify, and parse webhook callbacks",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src/", "README.md", "LICENSE"],
+  "engines": { "node": ">=14" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/engagelab/engagelab-otp-node.git" },
+  "homepage": "https://www.engagelab.com",
+  "keywords": ["engagelab", "otp", "sms", "verification", "webhook", "two-factor", "2fa"],
+  "scripts": { "test": "node test/test.js" }
+}
