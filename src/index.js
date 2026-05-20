@@ -4,7 +4,7 @@ const https = require('https');
 const crypto = require('crypto');
 const { URL } = require('url');
 
-const SDK_VERSION = '1.0.0';
+const SDK_VERSION = '1.0.1';
 
 // ─── Errors ───────────────────────────────────────────────────────────────────
 
